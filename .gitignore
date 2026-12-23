@@ -1,0 +1,6 @@
+# add .env file
+.env
+hadiths.db
+HadithTable.sql.gz
+allowed_channels.json
+__pycache__/
